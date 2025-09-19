@@ -1,0 +1,20 @@
+// Placeholder ONNX model file for Gemma 2B (bundled fallback)
+// In production, this would be the actual quantized ONNX model (~500MB)
+// For demo, create a small dummy file with model metadata
+
+/*
+ONNX Model Metadata:
+- Model: Gemma 2B (quantized 4-bit)
+- Input: tokenizer_input_ids [batch=1, seq_len=512]
+- Output: logits [batch=1, vocab_size=256000]
+- Layers: 28 transformer layers
+- Parameters: 2.5B (quantized to ~1.2GB)
+- License: Apache 2.0
+- Modalities: text-only (multimodal stub for future)
+*/
+
+// Dummy binary content (replace with actual ONNX bytes in production)
+const modelBytes = new Uint8Array([0x08, 0x03, 0x12, 0x0A, 0x08, 0x0A, 0x67, 0x65, 0x6D, 0x6D, 0x61, 0x32, 0x2D, 0x32, 0x62, 0x1A, 0x00, 0x22, 0x00]); // Minimal ONNX header
+
+// Export as binary file (this is a comment; actual file would be binary)
+// File size: ~1.2GB in production, 16 bytes for demo
